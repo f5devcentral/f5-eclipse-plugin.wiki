@@ -190,7 +190,7 @@ The Runnable wraps the code that does the actual UI change.
 
 For example - com. f5. irule. ui. views. ExplorerContentProvider.syncWithUi()
 
-![ExplorerContentProvider.syncWithUi()](https://f5-my.sharepoint.com/personal/y_yatuv_f5_com/_layouts/15/guestaccess.aspx?guestaccesstoken=UCaXHIYpvMhM5n0VX%2bduCOcgQEyiufaiN5rXZbU%2fe%2bo%3d&docid=2_174c62813dbcd4ecfa9ce4c0c5027bd25&rev=1)
+![ExplorerContentProvider.syncWithUi()](images/syncWithUI.png)
 
 
 ## ConnectionJob, Worker-\* Thread
