@@ -1,5 +1,4 @@
 
-# Getting Started with "F5 Plugin for Eclipse" Development
 
 ## Get the f5-eclipse code
 You'll need to create a local git repository 
